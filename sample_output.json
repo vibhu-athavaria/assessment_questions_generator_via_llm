@@ -1,0 +1,241 @@
+[
+  {
+    "subject_id": "550e8400-e29b-41d4-a716-446655440000",
+    "topic_id": "6ba7b810-9dad-11d1-80b4-00c04fd430c8",
+    "subtopic_id": "6ba7b814-9dad-11d1-80b4-00c04fd430c8",
+    "grade_id": "7c9e6679-7425-40de-944b-e07fc1f90ae7",
+    "question_text": "What is 7 × 8?",
+    "question_type": "multiple_choice",
+    "options": {
+      "A": "54",
+      "B": "56",
+      "C": "63",
+      "D": "64"
+    },
+    "correct_answer": "B",
+    "difficulty_level": 1,
+    "bloom_taxonomy_level": "Remember",
+    "estimated_time_seconds": 30,
+    "learning_objectives": [
+      "Recall basic multiplication facts for single-digit numbers",
+      "Demonstrate fluency with multiplication tables"
+    ],
+    "explanation": "7 × 8 = 56. This is a fundamental multiplication fact that students should memorize. You can verify by adding 7 eight times: 7 + 7 + 7 + 7 + 7 + 7 + 7 + 7 = 56.",
+    "hints": {
+      "hint1": "Think about counting by 7s eight times",
+      "hint2": "Remember that 7 × 8 is the same as 8 × 7",
+      "hint3": "The answer is between 50 and 60"
+    },
+    "canonical_form": "what 7 8",
+    "problem_signature": {
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "concept_hash": "a3f5e9b2c1d4",
+      "bloom_level": "Remember",
+      "num_options": 4
+    },
+    "sources": [
+      {
+        "description": "Common Core State Standards for Mathematics - Grade 3",
+        "type": "reference"
+      },
+      {
+        "url": "https://www.mathsisfun.com/tables.html",
+        "type": "citation"
+      }
+    ],
+    "is_active": true,
+    "meta_tags": {
+      "cognitive_level": "factual",
+      "question_format": "direct",
+      "real_world_application": false
+    },
+    "prerequisite_topic_ids": []
+  },
+  {
+    "subject_id": "550e8400-e29b-41d4-a716-446655440000",
+    "topic_id": "6ba7b810-9dad-11d1-80b4-00c04fd430c8",
+    "subtopic_id": "6ba7b814-9dad-11d1-80b4-00c04fd430c8",
+    "grade_id": "7c9e6679-7425-40de-944b-e07fc1f90ae7",
+    "question_text": "If you have 6 groups of 9 apples, how many apples do you have in total?",
+    "question_type": "multiple_choice",
+    "options": {
+      "A": "45",
+      "B": "54",
+      "C": "63",
+      "D": "72"
+    },
+    "correct_answer": "B",
+    "difficulty_level": 2,
+    "bloom_taxonomy_level": "Apply",
+    "estimated_time_seconds": 60,
+    "learning_objectives": [
+      "Apply multiplication to solve real-world problems",
+      "Understand multiplication as repeated addition or grouping"
+    ],
+    "explanation": "To find the total number of apples, we multiply the number of groups by the number of apples in each group: 6 × 9 = 54. This represents 6 groups, each containing 9 apples.",
+    "hints": {
+      "hint1": "Think about what operation you use when you have equal groups",
+      "hint2": "This is a multiplication problem: groups × items per group",
+      "hint3": "Calculate 6 × 9"
+    },
+    "canonical_form": "6 groups 9 apples many apples total",
+    "problem_signature": {
+      "type": "multiple_choice",
+      "difficulty": 2,
+      "concept_hash": "b4g6f0c3d2e5",
+      "bloom_level": "Apply",
+      "num_options": 4
+    },
+    "sources": [
+      {
+        "description": "Elementary mathematics curriculum standards",
+        "type": "reference"
+      }
+    ],
+    "is_active": true,
+    "meta_tags": {
+      "cognitive_level": "procedural",
+      "question_format": "scenario",
+      "real_world_application": true
+    },
+    "prerequisite_topic_ids": []
+  },
+  {
+    "subject_id": "550e8400-e29b-41d4-a716-446655440000",
+    "topic_id": "6ba7b810-9dad-11d1-80b4-00c04fd430c8",
+    "subtopic_id": "6ba7b814-9dad-11d1-80b4-00c04fd430c8",
+    "grade_id": "7c9e6679-7425-40de-944b-e07fc1f90ae7",
+    "question_text": "A rectangular garden has 12 rows with 15 plants in each row. If the gardener wants to reorganize the same number of plants into 18 equal rows, how many plants will be in each row?",
+    "question_type": "multiple_choice",
+    "options": {
+      "A": "8",
+      "B": "10",
+      "C": "12",
+      "D": "15"
+    },
+    "correct_answer": "B",
+    "difficulty_level": 4,
+    "bloom_taxonomy_level": "Analyze",
+    "estimated_time_seconds": 120,
+    "learning_objectives": [
+      "Apply multiplication and division in multi-step problems",
+      "Analyze relationships between multiplication and division",
+      "Solve problems involving reorganizing equal groups"
+    ],
+    "explanation": "First, find the total number of plants: 12 × 15 = 180 plants. Then, divide this total by the new number of rows: 180 ÷ 18 = 10 plants per row. This problem requires understanding that the total remains constant when reorganizing into different groupings.",
+    "hints": {
+      "hint1": "Start by finding the total number of plants in the original arrangement",
+      "hint2": "The total number of plants doesn't change when reorganizing",
+      "hint3": "After finding the total, divide by the new number of rows"
+    },
+    "canonical_form": "rectangular garden 12 rows 15 plants row reorganize 18 equal rows many plants row",
+    "problem_signature": {
+      "type": "multiple_choice",
+      "difficulty": 4,
+      "concept_hash": "c5h7g1d4e3f6",
+      "bloom_level": "Analyze",
+      "num_options": 4
+    },
+    "sources": [],
+    "is_active": true,
+    "meta_tags": {
+      "cognitive_level": "procedural",
+      "question_format": "problem_solving",
+      "real_world_application": true,
+      "requires_multi_step": true
+    },
+    "prerequisite_topic_ids": []
+  },
+  {
+    "subject_id": "660f9511-f3a-52e5-b827-557766551111",
+    "topic_id": "7cb8c921-adbe-22e2-91c5-11d15fe541d9",
+    "subtopic_id": "7cb8c925-adbe-22e2-91c5-11d15fe541d9",
+    "grade_id": "7c9e6679-7425-40de-944b-e07fc1f90ae7",
+    "question_text": "What fraction represents one part of a whole divided into 4 equal parts?",
+    "question_type": "multiple_choice",
+    "options": {
+      "A": "1/2",
+      "B": "1/3",
+      "C": "1/4",
+      "D": "4/1"
+    },
+    "correct_answer": "C",
+    "difficulty_level": 1,
+    "bloom_taxonomy_level": "Remember",
+    "estimated_time_seconds": 30,
+    "learning_objectives": [
+      "Identify unit fractions",
+      "Understand the relationship between the denominator and equal parts"
+    ],
+    "explanation": "When a whole is divided into 4 equal parts, each part is 1/4 (one-fourth) of the whole. The denominator (bottom number) tells us how many equal parts the whole is divided into, and the numerator (top number) tells us how many of those parts we have.",
+    "hints": {
+      "hint1": "The denominator shows how many equal parts the whole is divided into",
+      "hint2": "We're looking for just one of those parts",
+      "hint3": "The answer will have 1 on top and 4 on the bottom"
+    },
+    "canonical_form": "fraction represents one part whole divided 4 equal parts",
+    "problem_signature": {
+      "type": "multiple_choice",
+      "difficulty": 1,
+      "concept_hash": "d6i8h2e5f4g7",
+      "bloom_level": "Remember",
+      "num_options": 4
+    },
+    "sources": [],
+    "is_active": true,
+    "meta_tags": {
+      "cognitive_level": "factual",
+      "question_format": "direct",
+      "real_world_application": false
+    },
+    "prerequisite_topic_ids": []
+  },
+  {
+    "subject_id": "660f9511-f3a-52e5-b827-557766551111",
+    "topic_id": "7cb8c921-adbe-22e2-91c5-11d15fe541d9",
+    "subtopic_id": "7cb8c925-adbe-22e2-91c5-11d15fe541d9",
+    "grade_id": "7c9e6679-7425-40de-944b-e07fc1f90ae7",
+    "question_text": "Sarah ate 3/8 of a pizza and Tom ate 2/8 of the same pizza. What fraction of the pizza did they eat together?",
+    "question_type": "multiple_choice",
+    "options": {
+      "A": "5/8",
+      "B": "5/16",
+      "C": "1/8",
+      "D": "6/8"
+    },
+    "correct_answer": "A",
+    "difficulty_level": 3,
+    "bloom_taxonomy_level": "Apply",
+    "estimated_time_seconds": 90,
+    "learning_objectives": [
+      "Add fractions with like denominators",
+      "Apply fraction addition to real-world scenarios",
+      "Understand that the denominator remains the same when adding like fractions"
+    ],
+    "explanation": "To find the total fraction eaten, add the numerators while keeping the same denominator: 3/8 + 2/8 = (3 + 2)/8 = 5/8. Since both fractions have the same denominator (8), we only add the numerators (3 + 2 = 5).",
+    "hints": {
+      "hint1": "When fractions have the same denominator, add only the numerators",
+      "hint2": "The denominator stays as 8 because the pizza is still divided into 8 equal parts",
+      "hint3": "Add 3 and 2, then put the sum over 8"
+    },
+    "canonical_form": "sarah ate 3 8 pizza tom ate 2 8 same pizza fraction pizza eat together",
+    "problem_signature": {
+      "type": "multiple_choice",
+      "difficulty": 3,
+      "concept_hash": "e7j9i3f6g5h8",
+      "bloom_level": "Apply",
+      "num_options": 4
+    },
+    "sources": [],
+    "is_active": true,
+    "meta_tags": {
+      "cognitive_level": "procedural",
+      "question_format": "scenario",
+      "real_world_application": true
+    },
+    "prerequisite_topic_ids": [
+      "6ba7b810-9dad-11d1-80b4-00c04fd430c8"
+    ]
+  }
+]
